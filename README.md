@@ -10,7 +10,7 @@ Java client for the [Nexus](https://nexus.gerowallet.io) Cardano data API.
 <dependency>
   <groupId>io.github.gero-labs</groupId>
   <artifactId>nexus-java-client</artifactId>
-  <version>1.1.0</version>
+  <version>1.4.1</version>
 </dependency>
 ```
 
